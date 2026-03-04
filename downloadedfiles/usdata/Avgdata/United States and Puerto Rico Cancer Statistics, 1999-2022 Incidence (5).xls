@@ -1,0 +1,292 @@
+Notes	Cancer Sites	Cancer Sites Code	Year	Year Code	States	States Code	Count	Population	Age-Adjusted Rate	Age-Adjusted Rate Lower 95% Confidence Interval	Age-Adjusted Rate Upper 95% Confidence Interval	Age-Adjusted Rate Standard Error	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval	Crude Rate Standard Error
+	All Cancer Types	k	2018	2018	Alabama	1	28248	4975865	457.7	452.3	463.3	2.8	567.7	561.1	574.4	3.4
+	All Cancer Types	k	2018	2018	Alaska	2	3245	737758	438.7	422.8	455.1	8.2	439.8	424.8	455.2	7.7
+	All Cancer Types	k	2018	2018	Arizona	4	36848	6975645	424.9	420.5	429.4	2.3	528.2	522.9	533.7	2.8
+	All Cancer Types	k	2018	2018	Arkansas	5	19035	2996910	514.9	507.4	522.4	3.8	635.2	626.2	644.2	4.6
+	All Cancer Types	k	2018	2018	California	6	186391	39534383	426.7	424.7	428.7	1	471.5	469.3	473.6	1.1
+	All Cancer Types	k	2018	2018	Colorado	8	26190	5677145	419.6	414.4	424.8	2.7	461.3	455.8	466.9	2.9
+	All Cancer Types	k	2018	2018	Connecticut	9	23005	3611142	498.1	491.5	504.8	3.4	637.1	628.9	645.3	4.2
+	All Cancer Types	k	2018	2018	Delaware	10	6386	971109	496.7	484.1	509.5	6.5	657.6	641.6	673.9	8.2
+	All Cancer Types	k	2018	2018	District of Columbia	11	3101	685592	464.4	447.9	481.4	8.5	452.3	436.5	468.5	8.1
+	All Cancer Types	k	2018	2018	Florida	12	147307	21134036	498.4	495.7	501	1.3	697	693.5	700.6	1.8
+	All Cancer Types	k	2018	2018	Georgia	13	57102	10533201	494.4	490.3	498.6	2.1	542.1	537.7	546.6	2.3
+	All Cancer Types	k	2018	2018	Hawaii	15	7974	1460322	423.8	414.2	433.6	4.9	546	534.1	558.2	6.1
+	All Cancer Types	k	2018	2018	Idaho	16	9419	1768543	464.1	454.5	473.8	4.9	532.6	521.9	543.5	5.5
+	All Cancer Types	k	2018	2018	Illinois	17	74680	12888611	490.4	486.8	494	1.8	579.4	575.3	583.6	2.1
+	All Cancer Types	k	2018	2018	Indiana	18	39798	6725053	500.2	495.1	505.2	2.6	591.8	586	597.6	3
+	All Cancer Types	k	2018	2018	Iowa	19	20145	3171272	515.2	507.9	522.6	3.7	635.2	626.5	644.1	4.5
+	All Cancer Types	k	2018	2018	Kansas	20	16517	2931483	483.6	476.1	491.3	3.9	563.4	554.9	572.1	4.4
+	All Cancer Types	k	2018	2018	Kentucky	21	29560	4487486	540.2	533.8	546.5	3.2	658.7	651.2	666.3	3.8
+	All Cancer Types	k	2018	2018	Louisiana	22	28326	4669635	519.5	513.3	525.8	3.2	606.6	599.6	613.7	3.6
+	All Cancer Types	k	2018	2018	Maine	23	9646	1351094	493.1	482.8	503.5	5.3	713.9	699.8	728.3	7.3
+	All Cancer Types	k	2018	2018	Maryland	24	34625	6138132	474.2	469.1	479.4	2.6	564.1	558.2	570.1	3
+	All Cancer Types	k	2018	2018	Massachusetts	25	40702	6995945	471.3	466.6	476	2.4	581.8	576.2	587.5	2.9
+	All Cancer Types	k	2018	2018	Michigan	26	60627	10070557	477.2	473.3	481.1	2	602	597.2	606.8	2.4
+	All Cancer Types	k	2018	2018	Minnesota	27	34044	5650155	507.8	502.2	513.3	2.8	602.5	596.1	609	3.3
+	All Cancer Types	k	2018	2018	Mississippi	28	18096	2974452	508.2	500.7	515.9	3.9	608.4	599.5	617.3	4.5
+	All Cancer Types	k	2018	2018	Missouri	29	37039	6127896	488.3	483.2	493.5	2.6	604.4	598.3	610.6	3.1
+	All Cancer Types	k	2018	2018	Montana	30	6842	1066555	485.6	473.6	497.8	6.1	641.5	626.4	656.9	7.8
+	All Cancer Types	k	2018	2018	Nebraska	31	11267	1945600	501.8	492.3	511.4	4.9	579.1	568.5	589.9	5.5
+	All Cancer Types	k	2018	2018	Nevada	32	14284	3011561	402.5	395.8	409.3	3.5	474.3	466.6	482.1	4
+	All Cancer Types	k	2018	2018	New Hampshire	33	9303	1364796	507.5	496.8	518.4	5.5	681.6	667.9	695.6	7.1
+	All Cancer Types	k	2018	2018	New Jersey	34	57262	9218288	507.5	503.2	511.7	2.2	621.2	616.1	626.3	2.6
+	All Cancer Types	k	2018	2018	New Mexico	35	10182	2103024	387.8	380	395.7	4	484.2	474.8	493.7	4.8
+	All Cancer Types	k	2018	2018	New York	36	122222	20223114	495.2	492.3	498	1.5	604.4	601	607.8	1.7
+	All Cancer Types	k	2018	2018	North Carolina	37	62584	10273606	505.6	501.5	509.6	2.1	609.2	604.4	614	2.4
+	All Cancer Types	k	2018	2018	North Dakota	38	4093	771255	467.8	453.1	482.8	7.6	530.7	514.6	547.2	8.3
+	All Cancer Types	k	2018	2018	Ohio	39	73406	11762241	498.2	494.5	502	1.9	624.1	619.6	628.6	2.3
+	All Cancer Types	k	2018	2018	Oklahoma	40	21588	3927769	472.7	466.2	479.2	3.3	549.6	542.3	557	3.7
+	All Cancer Types	k	2018	2018	Oregon	41	23428	4183345	445.5	439.6	451.4	3	560	552.9	567.2	3.7
+	All Cancer Types	k	2018	2018	Pennsylvania	42	83857	12979955	492.1	488.6	495.5	1.8	646.1	641.7	650.4	2.2
+	All Cancer Types	k	2018	2018	Rhode Island	44	6918	1091716	497.3	485.2	509.5	6.2	633.7	618.8	648.8	7.6
+	All Cancer Types	k	2018	2018	South Carolina	45	29860	5020965	469.8	464.3	475.4	2.8	594.7	588	601.5	3.4
+	All Cancer Types	k	2018	2018	South Dakota	46	5142	875052	486.1	472.4	500.2	7.1	587.6	571.7	603.9	8.2
+	All Cancer Types	k	2018	2018	Tennessee	47	40229	6805791	487	482.2	491.9	2.5	591.1	585.3	596.9	2.9
+	All Cancer Types	k	2018	2018	Texas	48	131336	28507726	455.5	453	458	1.3	460.7	458.2	463.2	1.3
+	All Cancer Types	k	2018	2018	Utah	49	12119	3180855	432	424.2	439.9	4	381	374.2	387.8	3.5
+	All Cancer Types	k	2018	2018	Vermont	50	4156	640649	469.8	455	485.1	7.7	648.7	629.1	668.7	10.1
+	All Cancer Types	k	2018	2018	Virginia	51	43865	8546257	435.2	431	439.3	2.1	513.3	508.5	518.1	2.5
+	All Cancer Types	k	2018	2018	Washington	53	40722	7548121	467.3	462.7	472	2.4	539.5	534.3	544.8	2.7
+	All Cancer Types	k	2018	2018	West Virginia	54	12997	1810506	520.9	511.6	530.3	4.8	717.9	705.6	730.3	6.3
+	All Cancer Types	k	2018	2018	Wisconsin	55	36032	5858331	491.1	485.8	496.3	2.7	615.1	608.7	621.4	3.2
+	All Cancer Types	k	2018	2018	Wyoming	56	2918	574757	415.5	400	431.5	8	507.7	489.4	526.5	9.4
+Total	All Cancer Types	k	2018	2018			1864668	328535257	475.2	474.5	475.8	0.4	567.6	566.8	568.4	0.4
+	All Cancer Types	k	2019	2019	Alabama	1	28921	5003062	460.3	454.9	465.8	2.8	578.1	571.4	584.8	3.4
+	All Cancer Types	k	2019	2019	Alaska	2	3527	734875	474	457.6	491	8.5	479.9	464.2	496.1	8.1
+	All Cancer Types	k	2019	2019	Arizona	4	37765	7076680	422.7	418.3	427.1	2.2	533.7	528.3	539.1	2.7
+	All Cancer Types	k	2019	2019	Arkansas	5	19628	3003985	525.9	518.4	533.6	3.9	653.4	644.3	662.6	4.7
+	All Cancer Types	k	2019	2019	California	6	193816	39546541	437	435	439	1	490.1	487.9	492.3	1.1
+	All Cancer Types	k	2019	2019	Colorado	8	27394	5735841	428.8	423.6	434.1	2.7	477.6	472	483.3	2.9
+	All Cancer Types	k	2019	2019	Connecticut	9	23954	3607045	512.8	506.1	519.6	3.4	664.1	655.7	672.6	4.3
+	All Cancer Types	k	2019	2019	Delaware	10	6788	981262	512.2	499.5	525.1	6.5	691.8	675.4	708.4	8.4
+	All Cancer Types	k	2019	2019	District of Columbia	11	3097	687388	458.9	442.6	475.7	8.4	450.5	434.8	466.7	8.1
+	All Cancer Types	k	2019	2019	Florida	12	148229	21354150	489.4	486.8	492	1.3	694.1	690.6	697.7	1.8
+	All Cancer Types	k	2019	2019	Georgia	13	59196	10644091	498.8	494.7	502.9	2.1	556.1	551.7	560.6	2.3
+	All Cancer Types	k	2019	2019	Hawaii	15	8232	1457052	435.5	425.8	445.4	5	565	552.8	577.3	6.2
+	All Cancer Types	k	2019	2019	Idaho	16	10068	1808044	476.9	467.4	486.6	4.9	556.8	546	567.8	5.5
+	All Cancer Types	k	2019	2019	Illinois	17	76095	12850380	493.5	489.9	497.1	1.8	592.2	588	596.4	2.1
+	All Cancer Types	k	2019	2019	Indiana	18	40475	6761210	500.9	495.9	505.9	2.6	598.6	592.8	604.5	3
+	All Cancer Types	k	2019	2019	Iowa	19	20950	3183730	526.6	519.3	534	3.8	658	649.2	667	4.5
+	All Cancer Types	k	2019	2019	Kansas	20	17055	2933582	492.8	485.2	500.5	3.9	581.4	572.7	590.2	4.5
+	All Cancer Types	k	2019	2019	Kentucky	21	30521	4498372	551.3	544.9	557.7	3.2	678.5	670.9	686.1	3.9
+	All Cancer Types	k	2019	2019	Louisiana	22	28969	4664310	525.3	519.1	531.5	3.2	621.1	613.9	628.3	3.6
+	All Cancer Types	k	2019	2019	Maine	23	10154	1358177	508.1	497.7	518.6	5.3	747.6	733.1	762.3	7.4
+	All Cancer Types	k	2019	2019	Maryland	24	36798	6163229	495.8	490.6	501	2.7	597.1	591	603.2	3.1
+	All Cancer Types	k	2019	2019	Massachusetts	25	42874	7018932	487.4	482.7	492.2	2.4	610.8	605.1	616.6	3
+	All Cancer Types	k	2019	2019	Michigan	26	61681	10078255	478.7	474.8	482.6	2	612	607.2	616.9	2.5
+	All Cancer Types	k	2019	2019	Minnesota	27	34916	5686830	510.3	504.8	515.9	2.8	614	607.6	620.5	3.3
+	All Cancer Types	k	2019	2019	Mississippi	28	18222	2968793	505.5	498	513.2	3.9	613.8	604.9	622.8	4.5
+	All Cancer Types	k	2019	2019	Missouri	29	37823	6142973	493.1	488	498.2	2.6	615.7	609.5	621.9	3.2
+	All Cancer Types	k	2019	2019	Montana	30	6871	1075481	480.4	468.6	492.5	6.1	638.9	623.9	654.2	7.7
+	All Cancer Types	k	2019	2019	Nebraska	31	11259	1955249	492.2	482.9	501.6	4.8	575.8	565.2	586.6	5.4
+	All Cancer Types	k	2019	2019	Nevada	32	13872	3068927	379.8	373.4	386.4	3.3	452	444.5	459.6	3.8
+	All Cancer Types	k	2019	2019	New Hampshire	33	9725	1371767	519	508.3	529.9	5.5	708.9	694.9	723.2	7.2
+	All Cancer Types	k	2019	2019	New Jersey	34	58344	9258445	509.6	505.3	513.8	2.2	630.2	625.1	635.3	2.6
+	All Cancer Types	k	2019	2019	New Mexico	35	10688	2110087	400.5	392.6	408.4	4	506.5	497	516.2	4.9
+	All Cancer Types	k	2019	2019	New York	36	127059	20222633	508	505.1	510.8	1.5	628.3	624.9	631.8	1.8
+	All Cancer Types	k	2019	2019	North Carolina	37	65246	10369571	515.2	511.2	519.3	2.1	629.2	624.4	634.1	2.5
+	All Cancer Types	k	2019	2019	North Dakota	38	4205	776405	471.2	456.6	486.2	7.5	541.6	525.4	558.2	8.4
+	All Cancer Types	k	2019	2019	Ohio	39	74826	11787993	501	497.3	504.7	1.9	634.8	630.2	639.3	2.3
+	All Cancer Types	k	2019	2019	Oklahoma	40	22142	3943368	479.6	473.2	486.1	3.3	561.5	554.1	568.9	3.8
+	All Cancer Types	k	2019	2019	Oregon	41	25138	4215883	468	462.1	474	3	596.3	588.9	603.7	3.8
+	All Cancer Types	k	2019	2019	Pennsylvania	42	86019	12990844	498.6	495.1	502	1.8	662.2	657.7	666.6	2.3
+	All Cancer Types	k	2019	2019	Rhode Island	44	7178	1094502	510	497.9	522.4	6.2	655.8	640.7	671.2	7.7
+	All Cancer Types	k	2019	2019	South Carolina	45	30354	5077428	465.1	459.7	470.6	2.8	597.8	591.1	604.6	3.4
+	All Cancer Types	k	2019	2019	South Dakota	46	5336	882362	494.7	481	508.8	7.1	604.7	588.6	621.2	8.3
+	All Cancer Types	k	2019	2019	Tennessee	47	40862	6861830	485.2	480.4	490	2.5	595.5	589.7	601.3	2.9
+	All Cancer Types	k	2019	2019	Texas	48	134432	28855339	455	452.5	457.5	1.3	465.9	463.4	468.4	1.3
+	All Cancer Types	k	2019	2019	Utah	49	12429	3232646	430.3	422.7	438.1	3.9	384.5	377.8	391.3	3.4
+	All Cancer Types	k	2019	2019	Vermont	50	4241	641839	474.7	459.8	490	7.7	660.8	641	680.9	10.1
+	All Cancer Types	k	2019	2019	Virginia	51	46496	8596818	453.5	449.3	457.8	2.2	540.9	535.9	545.8	2.5
+	All Cancer Types	k	2019	2019	Washington	53	42093	7638394	472.1	467.5	476.7	2.4	551.1	545.8	556.4	2.7
+	All Cancer Types	k	2019	2019	West Virginia	54	12829	1800361	512	502.8	521.4	4.7	712.6	700.3	725	6.3
+	All Cancer Types	k	2019	2019	Wisconsin	55	37702	5879852	504.3	499.1	509.6	2.7	641.2	634.8	647.7	3.3
+	All Cancer Types	k	2019	2019	Wyoming	56	3132	575304	439	423.1	455.3	8.2	544.4	525.5	563.8	9.7
+Total	All Cancer Types	k	2019	2019			1919626	330232117	480.4	479.8	481.1	0.4	581.3	580.5	582.1	0.4
+	All Cancer Types	k	2020	2020	Alabama	1	26594	5031864	417.9	412.8	423.2	2.6	528.5	522.2	534.9	3.2
+	All Cancer Types	k	2020	2020	Alaska	2	3268	732964	427.6	412.2	443.4	7.9	445.9	430.7	461.4	7.8
+	All Cancer Types	k	2020	2020	Arizona	4	35562	7186683	386.6	382.5	390.8	2.1	494.8	489.7	500	2.6
+	All Cancer Types	k	2020	2020	Arkansas	5	17107	3014348	454.3	447.3	461.4	3.6	567.5	559	576.1	4.3
+	All Cancer Types	k	2020	2020	California	6	175678	39503200	390.9	389.1	392.8	1	444.7	442.6	446.8	1.1
+	All Cancer Types	k	2020	2020	Colorado	8	26018	5785219	397.9	392.9	402.9	2.5	449.7	444.3	455.2	2.8
+	All Cancer Types	k	2020	2020	Connecticut	9	21420	3577586	457.9	451.6	464.3	3.2	598.7	590.7	606.8	4.1
+	All Cancer Types	k	2020	2020	Delaware	10	6389	991862	468.4	456.4	480.6	6.1	644.1	628.4	660.1	8.1
+	All Cancer Types	k	2020	2020	District of Columbia	11	2777	670839	412.7	397.2	428.7	8	414	398.7	429.6	7.9
+	All Cancer Types	k	2020	2020	Florida	12	142056	21591299	460.1	457.6	462.6	1.3	657.9	654.5	661.4	1.7
+	All Cancer Types	k	2020	2020	Georgia	13	56044	10732390	461.9	458	465.8	2	522.2	517.9	526.5	2.2
+	All Cancer Types	k	2020	2020	Hawaii	15	7728	1451181	401.6	392.4	411.1	4.7	532.5	520.7	544.5	6.1
+	All Cancer Types	k	2020	2020	Idaho	16	9860	1849339	451.9	442.8	461.2	4.7	533.2	522.7	543.8	5.4
+	All Cancer Types	k	2020	2020	Illinois	17	69668	12790357	448.7	445.3	452.1	1.7	544.7	540.7	548.8	2.1
+	All Cancer Types	k	2020	2020	Indiana	18	37150	6789098	453.7	448.9	458.4	2.4	547.2	541.7	552.8	2.8
+	All Cancer Types	k	2020	2020	Iowa	19	19304	3190904	480.6	473.7	487.7	3.6	605	596.5	613.6	4.4
+	All Cancer Types	k	2020	2020	Kansas	20	15900	2938124	452.9	445.7	460.2	3.7	541.2	532.8	549.6	4.3
+	All Cancer Types	k	2020	2020	Kentucky	21	28349	4508155	505.3	499.3	511.5	3.1	628.8	621.5	636.2	3.7
+	All Cancer Types	k	2020	2020	Louisiana	22	25926	4652022	463.7	457.9	469.6	3	557.3	550.5	564.1	3.5
+	All Cancer Types	k	2020	2020	Maine	23	9727	1364517	478.7	468.7	488.9	5.1	712.9	698.8	727.2	7.2
+	All Cancer Types	k	2020	2020	Maryland	24	32480	6173689	432.7	427.9	437.6	2.5	526.1	520.4	531.9	2.9
+	All Cancer Types	k	2020	2020	Massachusetts	25	38497	6997713	433.5	429	437.9	2.3	550.1	544.7	555.7	2.8
+	All Cancer Types	k	2020	2020	Michigan	26	56825	10070627	437	433.2	440.7	1.9	564.3	559.6	568.9	2.4
+	All Cancer Types	k	2020	2020	Minnesota	27	32472	5710578	468	462.8	473.3	2.7	568.6	562.5	574.8	3.2
+	All Cancer Types	k	2020	2020	Mississippi	28	16167	2958409	445	438	452.1	3.6	546.5	538.1	555	4.3
+	All Cancer Types	k	2020	2020	Missouri	29	35586	6154426	457.2	452.3	462.1	2.5	578.2	572.2	584.3	3.1
+	All Cancer Types	k	2020	2020	Montana	30	6486	1087211	443.4	432.2	454.9	5.8	596.6	582.1	611.3	7.4
+	All Cancer Types	k	2020	2020	Nebraska	31	9901	1963273	428.9	420.2	437.7	4.4	504.3	494.4	514.3	5.1
+	All Cancer Types	k	2020	2020	Nevada	32	14978	3115840	400.2	393.7	406.9	3.4	480.7	473	488.5	3.9
+	All Cancer Types	k	2020	2020	New Hampshire	33	8815	1378702	462.3	452.3	472.6	5.2	639.4	626.1	652.9	6.8
+	All Cancer Types	k	2020	2020	New Jersey	34	53318	9272392	461.3	457.3	465.3	2	575	570.1	579.9	2.5
+	All Cancer Types	k	2020	2020	New Mexico	35	9740	2118488	357.8	350.4	365.2	3.8	459.8	450.7	469	4.7
+	All Cancer Types	k	2020	2020	New York	36	112366	20104710	446.6	443.9	449.3	1.4	558.9	555.6	562.2	1.7
+	All Cancer Types	k	2020	2020	North Carolina	37	60769	10453812	470.1	466.3	474	2	581.3	576.7	585.9	2.4
+	All Cancer Types	k	2020	2020	North Dakota	38	4117	779563	454.8	440.6	469.5	7.3	528.1	512.1	544.5	8.2
+	All Cancer Types	k	2020	2020	Ohio	39	69435	11798292	460.2	456.6	463.7	1.8	588.5	584.1	592.9	2.2
+	All Cancer Types	k	2020	2020	Oklahoma	40	20718	3965234	442	435.9	448.3	3.2	522.5	515.4	529.7	3.6
+	All Cancer Types	k	2020	2020	Oregon	41	22357	4245044	410.5	404.9	416.1	2.8	526.7	519.8	533.6	3.5
+	All Cancer Types	k	2020	2020	Pennsylvania	42	78059	12995477	447.8	444.5	451.1	1.7	600.7	596.5	604.9	2.1
+	All Cancer Types	k	2020	2020	Rhode Island	44	6139	1096444	427.5	416.5	438.7	5.7	559.9	546	574.1	7.1
+	All Cancer Types	k	2020	2020	South Carolina	45	29278	5132151	436.9	431.7	442.1	2.7	570.5	564	577.1	3.3
+	All Cancer Types	k	2020	2020	South Dakota	46	4984	887852	455.8	442.7	469.2	6.7	561.4	545.9	577.2	8
+	All Cancer Types	k	2020	2020	Tennessee	47	38459	6926091	448.9	444.3	453.5	2.4	555.3	549.7	560.9	2.8
+	All Cancer Types	k	2020	2020	Texas	48	126599	29234361	418.4	416	420.7	1.2	433	430.7	435.4	1.2
+	All Cancer Types	k	2020	2020	Utah	49	12125	3283982	406.7	399.4	414.2	3.8	369.2	362.7	375.8	3.4
+	All Cancer Types	k	2020	2020	Vermont	50	3966	642936	437.6	423.3	452.3	7.3	616.9	597.8	636.4	9.8
+	All Cancer Types	k	2020	2020	Virginia	51	42707	8637193	409.1	405.2	413.1	2	494.5	489.8	499.2	2.4
+	All Cancer Types	k	2020	2020	Washington	53	39100	7724566	430.4	426.1	434.8	2.2	506.2	501.2	511.2	2.6
+	All Cancer Types	k	2020	2020	West Virginia	54	11985	1791562	473.5	464.7	482.5	4.5	669	657	681.1	6.1
+	All Cancer Types	k	2020	2020	Wisconsin	55	34846	5896700	458.8	453.8	463.8	2.5	590.9	584.8	597.2	3.2
+	All Cancer Types	k	2020	2020	Wyoming	56	2932	577664	404.8	389.7	420.4	7.8	507.6	489.4	526.3	9.4
+Total	All Cancer Types	k	2020	2020			1772731	331526933	436.9	436.3	437.6	0.3	534.7	533.9	535.5	0.4
+	All Cancer Types	k	2021	2021	Alabama	1	28613	5050380	445.1	439.7	450.4	2.7	566.6	560	573.2	3.3
+	All Cancer Types	k	2021	2021	Alaska	2	3384	734923	439.9	424.4	455.8	8	460.5	445.1	476.2	7.9
+	All Cancer Types	k	2021	2021	Arizona	4	37314	7272487	397.1	393	401.3	2.1	513.1	507.9	518.3	2.7
+	All Cancer Types	k	2021	2021	Arkansas	5	18289	3028443	481.3	474.1	488.5	3.7	603.9	595.2	612.7	4.5
+	All Cancer Types	k	2021	2021	California	6	194472	39145060	428.1	426.1	430	1	496.8	494.6	499	1.1
+	All Cancer Types	k	2021	2021	Colorado	8	27418	5811596	413.1	408	418.1	2.6	471.8	466.2	477.4	2.8
+	All Cancer Types	k	2021	2021	Connecticut	9	24999	3603691	526.9	520.2	533.8	3.5	693.7	685.1	702.4	4.4
+	All Cancer Types	k	2021	2021	Delaware	10	6810	1004881	487.2	475.1	499.5	6.2	677.7	661.7	694	8.2
+	All Cancer Types	k	2021	2021	District of Columbia	11	3158	669037	467.7	451.3	484.7	8.5	472	455.7	488.8	8.4
+	All Cancer Types	k	2021	2021	Florida	12	156368	21830708	495.1	492.6	497.7	1.3	716.3	712.7	719.8	1.8
+	All Cancer Types	k	2021	2021	Georgia	13	60928	10790385	493.2	489.2	497.2	2	564.7	560.2	569.2	2.3
+	All Cancer Types	k	2021	2021	Hawaii	15	8458	1446745	432.9	423.3	442.6	4.9	584.6	572.2	597.2	6.4
+	All Cancer Types	k	2021	2021	Idaho	16	10563	1904537	465.1	456	474.3	4.7	554.6	544.1	565.3	5.4
+	All Cancer Types	k	2021	2021	Illinois	17	77096	12690341	493.8	490.2	497.4	1.8	607.5	603.2	611.8	2.2
+	All Cancer Types	k	2021	2021	Indiana	18	38613	6813798	467.1	462.3	471.9	2.4	566.7	561	572.4	2.9
+	All Cancer Types	k	2021	2021	Iowa	19	21336	3197944	525.2	517.9	532.6	3.7	667.2	658.3	676.2	4.6
+	All Cancer Types	k	2021	2021	Kansas	20	16840	2937946	474.8	467.4	482.3	3.8	573.2	564.6	581.9	4.4
+	All Cancer Types	k	2021	2021	Kentucky	21	30666	4507600	543.7	537.4	550	3.2	680.3	672.7	688	3.9
+	All Cancer Types	k	2021	2021	Louisiana	22	28384	4627047	505.3	499.2	511.4	3.1	613.4	606.3	620.6	3.6
+	All Cancer Types	k	2021	2021	Maine	23	10576	1378787	517.2	506.8	527.8	5.3	767.1	752.5	781.8	7.5
+	All Cancer Types	k	2021	2021	Maryland	24	35735	6175045	468	463	473	2.5	578.7	572.7	584.7	3.1
+	All Cancer Types	k	2021	2021	Massachusetts	25	42128	6991951	469.9	465.3	474.5	2.4	602.5	596.8	608.3	2.9
+	All Cancer Types	k	2021	2021	Michigan	26	61460	10038117	467	463.2	470.9	2	612.3	607.4	617.1	2.5
+	All Cancer Types	k	2021	2021	Minnesota	27	36164	5717968	512.3	506.9	517.8	2.8	632.5	626	639	3.3
+	All Cancer Types	k	2021	2021	Mississippi	28	18235	2949582	497.8	490.3	505.3	3.8	618.2	609.3	627.3	4.6
+	All Cancer Types	k	2021	2021	Missouri	29	38309	6170393	487.5	482.4	492.5	2.6	620.9	614.7	627.1	3.2
+	All Cancer Types	k	2021	2021	Montana	30	7036	1106366	471.5	460	483.2	5.9	636	621.2	651	7.6
+	All Cancer Types	k	2021	2021	Nebraska	31	10652	1964253	457.8	448.8	466.8	4.6	542.3	532	552.7	5.3
+	All Cancer Types	k	2021	2021	Nevada	32	15266	3146632	398.5	392	405	3.3	485.2	477.5	492.9	3.9
+	All Cancer Types	k	2021	2021	New Hampshire	33	9716	1387494	498.8	488.4	509.4	5.3	700.3	686.4	714.3	7.1
+	All Cancer Types	k	2021	2021	New Jersey	34	59878	9269175	511.8	507.6	516.1	2.1	646	640.8	651.2	2.6
+	All Cancer Types	k	2021	2021	New Mexico	35	10582	2116950	386.8	379.1	394.5	3.9	499.9	490.4	509.5	4.9
+	All Cancer Types	k	2021	2021	New York	36	126745	19854526	501.8	498.9	504.6	1.5	638.4	634.9	641.9	1.8
+	All Cancer Types	k	2021	2021	North Carolina	37	66253	10567100	503.6	499.6	507.5	2	627	622.2	631.8	2.4
+	All Cancer Types	k	2021	2021	North Dakota	38	4408	777982	489.6	474.7	504.8	7.6	566.6	550	583.6	8.5
+	All Cancer Types	k	2021	2021	Ohio	39	75762	11765227	497.8	494.1	501.5	1.9	643.9	639.4	648.6	2.3
+	All Cancer Types	k	2021	2021	Oklahoma	40	22354	3991634	473.1	466.7	479.5	3.2	560	552.7	567.4	3.7
+	All Cancer Types	k	2021	2021	Oregon	41	23517	4256465	423.7	418.1	429.3	2.9	552.5	545.5	559.6	3.6
+	All Cancer Types	k	2021	2021	Pennsylvania	42	82186	13013614	469	465.6	472.3	1.7	631.5	627.2	635.9	2.2
+	All Cancer Types	k	2021	2021	Rhode Island	44	6982	1097092	480.9	469.3	492.8	6	636.4	621.6	651.5	7.6
+	All Cancer Types	k	2021	2021	South Carolina	45	31221	5193848	455.4	450.1	460.7	2.7	601.1	594.5	607.8	3.4
+	All Cancer Types	k	2021	2021	South Dakota	46	5355	896299	485.1	471.6	498.9	6.9	597.5	581.6	613.7	8.2
+	All Cancer Types	k	2021	2021	Tennessee	47	40833	6963709	471.7	467	476.5	2.4	586.4	580.7	592.1	2.9
+	All Cancer Types	k	2021	2021	Texas	48	137601	29561286	445.7	443.3	448.1	1.2	465.5	463	467.9	1.3
+	All Cancer Types	k	2021	2021	Utah	49	13847	3339284	451.1	443.4	458.8	3.9	414.7	407.8	421.6	3.5
+	All Cancer Types	k	2021	2021	Vermont	50	4284	647093	464.4	449.8	479.4	7.5	662	642.4	682.2	10.1
+	All Cancer Types	k	2021	2021	Virginia	51	45309	8657348	428.9	424.9	433	2.1	523.4	518.6	528.2	2.5
+	All Cancer Types	k	2021	2021	Washington	53	43195	7741433	465.1	460.6	469.6	2.3	558	552.7	563.3	2.7
+	All Cancer Types	k	2021	2021	West Virginia	54	13210	1785249	520.9	511.6	530.3	4.8	740	727.4	752.7	6.4
+	All Cancer Types	k	2021	2021	Wisconsin	55	38393	5879978	499.4	494.2	504.6	2.6	652.9	646.4	659.5	3.3
+	All Cancer Types	k	2021	2021	Wyoming	56	3097	579548	414.8	399.7	430.4	7.8	534.4	515.7	553.5	9.6
+Total	All Cancer Types	k	2021	2021			1933998	332048977	470.4	469.7	471.1	0.3	582.4	581.6	583.3	0.4
+	All Cancer Types	k	2022	2022	Alabama	1	29092	5073903	446.3	441	451.6	2.7	573.4	566.8	580	3.4
+	All Cancer Types	k	2022	2022	Alaska	2	3504	733276	447.6	432.2	463.4	7.9	477.9	462.2	493.9	8.1
+	All Cancer Types	k	2022	2022	Arizona	4	37997	7365684	395.7	391.6	399.9	2.1	515.9	510.7	521.1	2.6
+	All Cancer Types	k	2022	2022	Arkansas	5	18358	3046404	475.6	468.6	482.8	3.6	602.6	593.9	611.4	4.4
+	All Cancer Types	k	2022	2022	California	6	190859	39040616	415.1	413.2	417	1	488.9	486.7	491.1	1.1
+	All Cancer Types	k	2022	2022	Colorado	8	26876	5841039	398	393.1	402.9	2.5	460.1	454.6	465.7	2.8
+	All Cancer Types	k	2022	2022	Connecticut	9	24078	3608706	498	491.5	504.6	3.3	667.2	658.8	675.7	4.3
+	All Cancer Types	k	2022	2022	Delaware	10	6912	1019459	480.3	468.4	492.4	6.1	678	662.1	694.2	8.2
+	All Cancer Types	k	2022	2022	District of Columbia	11	2728	670949	401.1	385.9	416.7	7.8	406.6	391.5	422.1	7.8
+	All Cancer Types	k	2022	2022	Florida	12	152093	22245521	470	467.5	472.5	1.3	683.7	680.3	687.1	1.8
+	All Cancer Types	k	2022	2022	Georgia	13	61724	10913150	488.4	484.4	492.3	2	565.6	561.1	570.1	2.3
+	All Cancer Types	k	2022	2022	Hawaii	15	8477	1439399	428.6	419.2	438.2	4.8	588.9	576.5	601.6	6.4
+	All Cancer Types	k	2022	2022	Idaho	16	10333	1938996	442	433.3	450.9	4.5	532.9	522.7	543.3	5.2
+	All Cancer Types	k	2022	2022	Illinois	17	75365	12582515	478.3	474.8	481.8	1.8	599	594.7	603.3	2.2
+	All Cancer Types	k	2022	2022	Indiana	18	37098	6832274	443	438.4	447.7	2.4	543	537.5	548.5	2.8
+	All Cancer Types	k	2022	2022	Iowa	19	21354	3199693	521.1	513.9	528.4	3.7	667.4	658.5	676.4	4.6
+	All Cancer Types	k	2022	2022	Kansas	20	16702	2936716	466	458.8	473.4	3.7	568.7	560.1	577.4	4.4
+	All Cancer Types	k	2022	2022	Kentucky	21	30115	4511563	526.6	520.5	532.8	3.1	667.5	660	675.1	3.8
+	All Cancer Types	k	2022	2022	Louisiana	22	28593	4588023	504	498	510.1	3.1	623.2	616	630.5	3.7
+	All Cancer Types	k	2022	2022	Maine	23	10320	1389338	486.9	477	497	5.1	742.8	728.5	757.3	7.3
+	All Cancer Types	k	2022	2022	Maryland	24	36510	6163981	470.7	465.8	475.7	2.5	592.3	586.3	598.4	3.1
+	All Cancer Types	k	2022	2022	Massachusetts	25	36157	6982740	397.2	393	401.4	2.2	517.8	512.5	523.2	2.7
+	All Cancer Types	k	2022	2022	Michigan	26	62461	10033281	469.3	465.4	473.1	2	622.5	617.7	627.4	2.5
+	All Cancer Types	k	2022	2022	Minnesota	27	36726	5714300	512.8	507.4	518.2	2.8	642.7	636.1	649.3	3.4
+	All Cancer Types	k	2022	2022	Mississippi	28	17711	2938928	477.9	470.7	485.2	3.7	602.6	593.8	611.6	4.5
+	All Cancer Types	k	2022	2022	Missouri	29	38345	6177168	482.9	478	488	2.5	620.8	614.6	627	3.2
+	All Cancer Types	k	2022	2022	Montana	30	6755	1122878	444.8	433.7	456.1	5.7	601.6	587.3	616.1	7.3
+	All Cancer Types	k	2022	2022	Nebraska	31	10558	1968060	446	437.2	454.8	4.5	536.5	526.3	546.8	5.2
+	All Cancer Types	k	2022	2022	Nevada	32	16068	3177421	408.8	402.4	415.4	3.3	505.7	497.9	513.6	4
+	All Cancer Types	k	2022	2022	New Hampshire	33	9313	1399003	464.4	454.5	474.4	5.1	665.7	652.2	679.3	6.9
+	All Cancer Types	k	2022	2022	New Jersey	34	59677	9260817	504	499.8	508.1	2.1	644.4	639.2	649.6	2.6
+	All Cancer Types	k	2022	2022	New Mexico	35	10475	2113476	377.7	370.2	385.3	3.8	495.6	486.2	505.2	4.8
+	All Cancer Types	k	2022	2022	New York	36	126780	19673200	497.9	495.1	500.8	1.4	644.4	640.9	648	1.8
+	All Cancer Types	k	2022	2022	North Carolina	37	65678	10695965	487.9	484.1	491.8	2	614	609.4	618.8	2.4
+	All Cancer Types	k	2022	2022	North Dakota	38	4093	778912	449.5	435.3	464	7.3	525.5	509.5	541.8	8.2
+	All Cancer Types	k	2022	2022	Ohio	39	73475	11759697	478.4	474.8	482	1.8	624.8	620.3	629.3	2.3
+	All Cancer Types	k	2022	2022	Oklahoma	40	22648	4019271	472.2	465.9	478.5	3.2	563.5	556.2	570.9	3.7
+	All Cancer Types	k	2022	2022	Oregon	41	23431	4239379	416.2	410.7	421.7	2.8	552.7	545.6	559.8	3.6
+	All Cancer Types	k	2022	2022	Pennsylvania	42	81042	12972091	457.8	454.5	461.1	1.7	624.7	620.4	629.1	2.2
+	All Cancer Types	k	2022	2022	Rhode Island	44	6592	1093842	448.5	437.3	459.9	5.7	602.6	588.2	617.4	7.4
+	All Cancer Types	k	2022	2022	South Carolina	45	31428	5282955	446.9	441.8	452.1	2.6	594.9	588.3	601.5	3.4
+	All Cancer Types	k	2022	2022	South Dakota	46	5455	909869	478.5	465.4	492	6.8	599.5	583.7	615.7	8.1
+	All Cancer Types	k	2022	2022	Tennessee	47	40429	7048976	455.4	450.9	460	2.3	573.5	568	579.2	2.9
+	All Cancer Types	k	2022	2022	Texas	48	139487	30029848	439.9	437.5	442.3	1.2	464.5	462.1	466.9	1.2
+	All Cancer Types	k	2022	2022	Utah	49	14230	3381236	452.7	445.2	460.3	3.9	420.9	414	427.8	3.5
+	All Cancer Types	k	2022	2022	Vermont	50	4476	647110	471.8	457.3	486.7	7.5	691.7	671.6	712.3	10.3
+	All Cancer Types	k	2022	2022	Virginia	51	46489	8679099	430.9	426.9	434.9	2	535.6	530.8	540.5	2.5
+	All Cancer Types	k	2022	2022	Washington	53	42083	7784477	445.5	441.2	449.9	2.2	540.6	535.4	545.8	2.6
+	All Cancer Types	k	2022	2022	West Virginia	54	13341	1774035	523.8	514.5	533.2	4.8	752	739.3	764.9	6.5
+	All Cancer Types	k	2022	2022	Wisconsin	55	38430	5890543	493.2	488.1	498.4	2.6	652.4	645.9	659	3.3
+	All Cancer Types	k	2022	2022	Wyoming	56	3098	581629	413.2	398.1	428.7	7.8	532.6	514	551.7	9.6
+Total	All Cancer Types	k	2022	2022			1916019	333271411	458.5	457.8	459.2	0.3	574.9	574.1	575.7	0.4
+Total	All Cancer Types	k					9407042	1655614695	464.1	463.8	464.4	0.2	568.2	567.8	568.6	0.2
+---	All Cancer Types	k														
+"Dataset: United States and Puerto Rico Cancer Statistics, 1999-2022 Incidence"	All Cancer Types	k														
+Query Parameters:	All Cancer Types	k														
+Year: 2018; 2019; 2020; 2021; 2022	All Cancer Types	k														
+Group By: Year; States	All Cancer Types	k														
+Show Totals: True	All Cancer Types	k														
+Show Zero Values: False	All Cancer Types	k														
+Show Suppressed: False	All Cancer Types	k														
+"Calculate Rates Per: 100,000"	All Cancer Types	k														
+Standard Population: 2000 U.S. Std. Million	All Cancer Types	k														
+---	All Cancer Types	k														
+Help: See http://wonder.cdc.gov/wonder/help/cancer-v2022.html for more information.	All Cancer Types	k														
+---	All Cancer Types	k														
+"Query Date: Feb 28, 2026 3:08:41 AM"	All Cancer Types	k														
+---	All Cancer Types	k														
+"Suggested Citation: United States Cancer Statistics - Incidence: 1999 - 2022, WONDER Online Database. United States Department"	All Cancer Types	k														
+"of Health and Human Services, Centers for Disease Control and Prevention and National Cancer Institute; 2024 submission; 2025"	All Cancer Types	k														
+"release. Accessed at http://wonder.cdc.gov/cancer-v2022.html on Feb 28, 2026 3:08:41 AM"	All Cancer Types	k														
+---	All Cancer Types	k														
+Caveats:	All Cancer Types	k														
+1. These states are missing data for the indicated year: Mississippi 1999-2002; South Dakota 1999-2000.	All Cancer Types	k														
+2. Data are from selected statewide and metropolitan area cancer registries that meet data quality criteria. Incidence data	All Cancer Types	k														
+shown for the United States are diagnoses and populations from included registries only.	All Cancer Types	k														
+"3. Information on primary site, behavior, and histology was coded according to the International Classification of Diseases for"	All Cancer Types	k														
+"Oncology, Third Edition (ICD-O-3) and categorized according to the revised SEER recodes dated March 1, 2018, which define"	All Cancer Types	k														
+standard groupings of primary cancer sites.	All Cancer Types	k														
+"4. For the 2005 year, the Census Bureau estimates that 203,937 persons were displaced from Alabama, Louisiana, Mississippi and"	All Cancer Types	k														
+Texas due to Hurricanes Katrina and Rita. CDC WONDER does not include the displaced persons in the 2005 population counts for	All Cancer Types	k														
+"these states, nor are these counts included in the summary populations for the affected division, regions or national"	All Cancer Types	k														
+"population. However, the USCS web site does include these displaced persons in the national population figures for 2005."	All Cancer Types	k														

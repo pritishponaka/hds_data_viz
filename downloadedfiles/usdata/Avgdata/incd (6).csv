@@ -1,0 +1,54 @@
+State,indicator,timeframe,FIPS,"Age-Adjusted Incidence Rate([rate note]) - cases per 100,000",Lower 95% Confidence Interval,Upper 95% Confidence Interval,CI*Rank([rank note]),Lower CI (CI*Rank),Upper CI (CI*Rank),Average Annual Count,Recent Trend,Recent 5-Year Trend ([trend note]) in Incidence Rates,Lower 95% Confidence Interval,Upper 95% Confidence Interval
+US (SEER+NPCR)(1),Brain ONS,2018-2022,0,6.3,6.2,6.3,N/A , N/A , N/A,23548,falling,-1.6,-2.1,-1.1
+Montana(2),Brain ONS,2018-2022,30000,7.4,6.7,8.1,1,1,27,97,stable,-0.4,-1.1,0.3
+Vermont(2),Brain ONS,2018-2022,50000,7.4,6.5,8.4,2,1,36,59,stable,0.1,-1.4,1.7
+New Hampshire(2),Brain ONS,2018-2022,33000,7.4,6.8,8,3,1,25,124,stable,-0.2,-1.3,1
+Connecticut(7),Brain ONS,2018-2022,9000,7.2,6.8,7.6,4,1,20,306,stable,-0.1,-0.4,0.2
+Utah(7),Brain ONS,2018-2022,49000,7.1,6.7,7.5,5,1,26,220,stable,0,-0.4,0.4
+Washington(1),Brain ONS,2018-2022,53000,7,6.8,7.3,6,1,19,599,falling,-0.5,-0.9,-0.1
+Kentucky(7),Brain ONS,2018-2022,21000,7,6.7,7.4,8,1,23,360,falling,-1.2,-3.3,-0.2
+Idaho(7),Brain ONS,2018-2022,16000,7,6.5,7.6,7,1,31,144,stable,-0.5,-1.3,0.5
+Minnesota(2),Brain ONS,2018-2022,27000,7,6.7,7.3,9,1,22,446,stable,0.5,-0.1,1.2
+Maine(2),Brain ONS,2018-2022,23000,7,6.4,7.6,10,1,35,124,stable,-0.8,-1.8,0.2
+West Virginia(2),Brain ONS,2018-2022,54000,7,6.4,7.5,11,1,32,151,stable,-0.6,-1.3,0.1
+Nebraska(2),Brain ONS,2018-2022,31000,6.9,6.4,7.5,12,1,33,148,stable,-0.1,-0.6,0.5
+Wisconsin(2),Brain ONS,2018-2022,55000,6.8,6.6,7.1,13,3,27,473,falling,-1.1,-3.5,-0.6
+Florida(2),Brain ONS,2018-2022,12000,6.8,6.6,6.9,14,7,23,1816,falling,-0.4,-0.7,-0.1
+Pennsylvania(2),Brain ONS,2018-2022,42000,6.7,6.5,6.9,15,7,26,1037,falling,-2.3,-4.1,-1
+Arkansas(2),Brain ONS,2018-2022,5000,6.7,6.3,7.1,16,3,35,233,stable,-0.5,-5.2,0.8
+Alabama(2),Brain ONS,2018-2022,1000,6.7,6.4,7,17,4,31,387,stable,-0.2,-0.9,0.4
+Kansas(2),Brain ONS,2018-2022,20000,6.7,6.3,7.1,18,3,36,217,stable,-0.2,-1,0.5
+Missouri(2),Brain ONS,2018-2022,29000,6.6,6.4,6.9,19,6,31,471,stable,-0.3,-0.7,0.2
+New Jersey(7),Brain ONS,2018-2022,34000,6.6,6.4,6.8,21,8,30,700,falling,-0.6,-0.8,-0.3
+Iowa(7),Brain ONS,2018-2022,19000,6.6,6.2,7,20,4,38,242,falling,-1.8,-5.5,-0.4
+Ohio(2),Brain ONS,2018-2022,39000,6.5,6.3,6.7,22,10,31,888,falling,-4,-7.7,-0.5
+Indiana(2),Brain ONS,2018-2022,18000,6.5,6.3,6.8,23,9,34,493,falling,-0.6,-1.3,-0.1
+Rhode Island(2),Brain ONS,2018-2022,44000,6.5,5.8,7.1,24,2,47,85,falling,-1.2,-2.2,-0.2
+Massachusetts(2),Brain ONS,2018-2022,25000,6.4,6.2,6.7,25,11,36,522,falling,-5,-8.6,-1.1
+Tennessee(2),Brain ONS,2018-2022,47000,6.4,6.2,6.7,26,11,37,503,stable,-0.4,-1,0.2
+North Carolina(2),Brain ONS,2018-2022,37000,6.4,6.2,6.6,27,16,37,758,stable,-0.5,-0.9,0
+Oklahoma(2),Brain ONS,2018-2022,40000,6.3,6,6.7,28,10,42,277,falling,-0.8,-1.3,-0.3
+Oregon(2),Brain ONS,2018-2022,41000,6.3,6,6.6,29,13,43,314,falling,-3,-5.5,-1.8
+New York(7),Brain ONS,2018-2022,36000,6.2,6,6.3,31,24,40,1408,falling,-0.6,-0.8,-0.4
+Arizona(2),Brain ONS,2018-2022,4000,6.2,5.9,6.4,30,21,42,513,falling,-1.2,-2.6,-0.8
+Delaware(2),Brain ONS,2018-2022,10000,6.1,5.5,6.8,32,5,50,73,falling,-1.5,-5.5,-0.6
+Colorado(2),Brain ONS,2018-2022,8000,6.1,5.8,6.4,33,20,44,386,falling,-0.7,-1.4,-0.1
+Illinois(7),Brain ONS,2018-2022,17000,6.1,5.9,6.3,34,25,43,867,falling,-0.7,-2.1,-0.4
+Michigan(2),Brain ONS,2018-2022,26000,6.1,5.9,6.3,35,25,43,718,falling,-1.6,-3.9,-1.1
+South Carolina(2),Brain ONS,2018-2022,45000,6.1,5.8,6.4,36,22,45,372,falling,-0.6,-1.2,-0.1
+Maryland(2),Brain ONS,2018-2022,24000,6,5.8,6.3,37,23,45,419,falling,-0.7,-1.3,-0.1
+Texas(7),Brain ONS,2018-2022,48000,6,5.9,6.1,38,29,43,1799,falling,-0.9,-1,-0.7
+North Dakota(2),Brain ONS,2018-2022,38000,6,5.2,6.8,39,5,50,51,stable,-1,-2.4,0.5
+Alaska(2),Brain ONS,2018-2022,2900,5.9,5.1,6.8,40,4,50,45,stable,-0.9,-2.5,0.9
+Georgia(7),Brain ONS,2018-2022,13000,5.9,5.7,6.1,41,31,47,678,falling,-0.9,-2,-0.6
+California(7),Brain ONS,2018-2022,6000,5.8,5.7,5.9,42,37,46,2491,falling,-0.6,-1.5,-0.4
+Virginia(2),Brain ONS,2018-2022,51000,5.6,5.4,5.9,43,37,50,545,stable,-1.5,-8.6,0.6
+Wyoming(2),Brain ONS,2018-2022,56000,5.6,4.8,6.5,44,8,51,38,stable,-1.3,-3.2,0.6
+District of Columbia(2),Brain ONS,2018-2022,11001,5.6,4.8,6.5,45,9,50,38,stable,-0.1,-1.7,1.5
+Louisiana(7),Brain ONS,2018-2022,22000,5.6,5.3,5.9,46,36,50,289,stable,-0.2,-0.6,0.3
+Mississippi(2),Brain ONS,2018-2022,28000,5.5,5.2,5.9,47,33,50,183,stable,-0.7,-1.7,0.3
+Nevada(2),Brain ONS,2018-2022,32000,5.4,5.1,5.8,48,38,50,189,stable,-0.8,-1.6,0
+South Dakota(2),Brain ONS,2018-2022,46000,5.4,4.7,6.1,49,23,51,52,falling,-1.6,-3.1,-0.1
+New Mexico(7),Brain ONS,2018-2022,35000,5.3,4.9,5.7,50,39,50,130,stable,-0.2,-0.7,0.3
+Hawaii(7),Brain ONS,2018-2022,15000,4.2,3.8,4.7,51,50,51,72,stable,-0.3,-1.2,0.6
+Puerto Rico(2),Brain ONS,2018-2022,72001,4.1,3.8,4.4,N/A , N/A , N/A,162,falling,-1.8,-3.9,-0.8

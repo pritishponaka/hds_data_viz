@@ -1,0 +1,54 @@
+State,indicator,timeframe,FIPS,"Age-Adjusted Incidence Rate([rate note]) - cases per 100,000",Lower 95% Confidence Interval,Upper 95% Confidence Interval,CI*Rank([rank note]),Lower CI (CI*Rank),Upper CI (CI*Rank),Average Annual Count,Recent Trend,Recent 5-Year Trend ([trend note]) in Incidence Rates,Lower 95% Confidence Interval,Upper 95% Confidence Interval
+US (SEER+NPCR)(1),All Cancer Types,2018-2022,0,448.6,448.3,448.9,N/A , N/A , N/A,1821045,falling,-1,-1.6,-0.5
+Kentucky(7),All Cancer Types,2018-2022,21000,519,516.2,521.8,1,1,1,29054,stable,-0.6,-1.2,0
+Iowa(7),All Cancer Types,2018-2022,19000,498.8,495.6,502,2,2,3,20049,rising,0.7,0.4,1.1
+West Virginia(2),All Cancer Types,2018-2022,54000,498.1,494,502.1,3,2,3,12584,rising,0.5,0.1,1.4
+Louisiana(7),All Cancer Types,2018-2022,22000,489.2,486.5,491.9,4,4,6,27260,stable,0,-0.2,0.1
+Minnesota(2),All Cancer Types,2018-2022,27000,486.8,484.4,489.1,5,4,6,33837,stable,0.8,-0.5,2.1
+Maine(2),All Cancer Types,2018-2022,23000,482.3,477.8,486.9,6,4,10,9809,stable,-0.1,-0.4,0.6
+North Carolina(2),All Cancer Types,2018-2022,37000,479,477.2,480.7,7,6,10,61926,stable,-0.1,-0.3,0
+New Jersey(7),All Cancer Types,2018-2022,34000,477.4,475.6,479.2,8,6,11,55326,falling,-0.5,-0.7,-0.4
+Connecticut(7),All Cancer Types,2018-2022,9000,476.7,473.8,479.5,9,6,14,22517,stable,0.2,-0.2,1.1
+Arkansas(2),All Cancer Types,2018-2022,5000,476,472.8,479.2,10,6,15,17980,falling,-2.2,-3,-1.6
+New Hampshire(2),All Cancer Types,2018-2022,33000,473.2,468.6,477.8,11,7,19,9075,falling,-0.6,-0.8,-0.5
+Ohio(2),All Cancer Types,2018-2022,39000,472.9,471.3,474.5,12,10,16,71356,stable,-0.1,-0.2,0.1
+Mississippi(2),All Cancer Types,2018-2022,28000,472.8,469.6,476.1,13,8,17,17197,falling,-1.3,-1.9,-0.9
+Wisconsin(2),All Cancer Types,2018-2022,55000,472.2,469.9,474.4,14,10,17,35861,stable,0,-0.1,0.1
+Georgia(7),All Cancer Types,2018-2022,13000,471.9,470.1,473.7,15,10,17,57143,stable,0,-0.2,0.1
+Delaware(2),All Cancer Types,2018-2022,10000,469.9,464.6,475.4,16,8,21,6418,falling,-0.9,-1.3,-0.7
+Florida(2),All Cancer Types,2018-2022,12000,467.6,466.5,468.7,17,16,20,144928,stable,-0.2,-0.4,0
+Missouri(2),All Cancer Types,2018-2022,29000,467.2,465,469.4,18,15,21,36330,stable,-0.1,-0.3,0
+New York(7),All Cancer Types,2018-2022,36000,467.1,465.9,468.3,19,16,20,117656,stable,-0.2,-0.6,0.5
+South Dakota(2),All Cancer Types,2018-2022,46000,465.3,459.4,471.3,20,11,26,5105,stable,0.1,-0.1,0.8
+Illinois(7),All Cancer Types,2018-2022,17000,464.2,462.6,465.7,21,19,22,72068,falling,-0.4,-0.5,-0.2
+Kansas(2),All Cancer Types,2018-2022,20000,461.2,458,464.5,22,19,26,16174,falling,-1.2,-2,-0.6
+Indiana(2),All Cancer Types,2018-2022,18000,458.2,456.1,460.4,23,22,27,37492,falling,-3,-3.8,-2.5
+Tennessee(2),All Cancer Types,2018-2022,47000,457.1,455,459.2,24,22,29,39137,falling,-1.5,-2.3,-0.7
+Oklahoma(2),All Cancer Types,2018-2022,40000,456.7,453.9,459.5,25,22,30,21377,stable,0.1,-0.1,0.4
+Pennsylvania(2),All Cancer Types,2018-2022,42000,456.5,455,458,26,23,29,79597,falling,-2.2,-2.9,-1.5
+North Dakota(2),All Cancer Types,2018-2022,38000,453.6,447.2,460.1,27,21,34,4078,stable,-0.2,-0.5,0
+Montana(2),All Cancer Types,2018-2022,30000,452.7,447.6,457.8,28,23,34,6628,falling,-2.1,-3.6,-1.2
+Vermont(2),All Cancer Types,2018-2022,50000,452.5,446.1,459.1,29,22,34,4126,stable,0,-0.4,1.1
+Rhode Island(2),All Cancer Types,2018-2022,44000,452,447,457.2,30,23,34,6487,falling,-2.4,-4.7,-0.5
+Maryland(2),All Cancer Types,2018-2022,24000,451.3,449.1,453.5,31,27,33,33991,stable,-0.2,-0.5,0.7
+Nebraska(2),All Cancer Types,2018-2022,31000,450,446,454,32,26,34,10405,falling,-2.9,-3.7,-2
+Michigan(2),All Cancer Types,2018-2022,26000,449.2,447.6,450.9,33,29,34,58577,falling,-0.8,-1,-0.7
+Idaho(7),All Cancer Types,2018-2022,16000,446,442,450.1,34,29,35,9760,falling,-1.6,-2.4,-1
+Washington(1),All Cancer Types,2018-2022,53000,439.7,437.7,441.6,35,34,37,39991,falling,-0.8,-0.9,-0.7
+South Carolina(2),All Cancer Types,2018-2022,45000,438.4,436.1,440.7,36,35,37,29379,falling,-1.3,-2,-0.8
+Alabama(2),All Cancer Types,2018-2022,1000,432.6,430.3,435,37,37,40,27512,falling,-0.7,-1,-0.5
+Alaska(2),All Cancer Types,2018-2022,2900,432.6,425.6,439.6,38,35,41,3287,stable,0.1,-0.7,1.7
+Massachusetts(2),All Cancer Types,2018-2022,25000,432.2,430.2,434.2,39,37,40,38479,falling,-3.5,-5.9,-1.1
+Texas(7),All Cancer Types,2018-2022,48000,430.6,429.6,431.7,40,37,41,130184,falling,-0.6,-1.1,-0.2
+Utah(7),All Cancer Types,2018-2022,49000,422.1,418.8,425.5,41,40,43,12570,rising,1.2,0.6,2.1
+District of Columbia(2),All Cancer Types,2018-2022,11001,420.9,413.9,428,42,39,44,2843,falling,-1.1,-1.7,-0.7
+Oregon(2),All Cancer Types,2018-2022,41000,418.7,416.2,421.2,43,41,44,22862,falling,-2.4,-3.3,-1.3
+Virginia(2),All Cancer Types,2018-2022,51000,414.6,412.8,416.4,44,43,45,43276,stable,-0.3,-0.6,0.7
+Wyoming(2),All Cancer Types,2018-2022,56000,407,400.2,413.9,45,44,48,2963,falling,-0.6,-0.9,-0.3
+Hawaii(7),All Cancer Types,2018-2022,15000,406.9,402.7,411.1,46,45,47,7853,stable,0,-0.4,0.8
+California(7),All Cancer Types,2018-2022,6000,405.6,404.7,406.4,47,45,47,182061,stable,-0.2,-0.5,0.4
+Colorado(2),All Cancer Types,2018-2022,8000,396.8,394.5,399,48,47,48,25849,falling,-0.8,-1,-0.7
+Arizona(2),All Cancer Types,2018-2022,4000,392.4,390.6,394.3,49,49,50,36011,falling,-1.7,-2.7,-1
+Nevada(2),All Cancer Types,2018-2022,32000,387.7,384.8,390.6,50,49,50,14505,falling,-1.3,-1.6,-0.9
+New Mexico(7),All Cancer Types,2018-2022,35000,372.9,369.5,376.3,51,51,51,10093,falling,-0.8,-1,-0.5
+Puerto Rico(2),All Cancer Types,2018-2022,72001,344.4,341.9,347,N/A , N/A , N/A,16095,falling,-2.1,-3.2,-1.3

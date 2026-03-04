@@ -1,0 +1,54 @@
+State,indicator,timeframe,FIPS,"Age-Adjusted Incidence Rate([rate note]) - cases per 100,000",Lower 95% Confidence Interval,Upper 95% Confidence Interval,CI*Rank([rank note]),Lower CI (CI*Rank),Upper CI (CI*Rank),Average Annual Count,Recent Trend,Recent 5-Year Trend ([trend note]) in Incidence Rates,Lower 95% Confidence Interval,Upper 95% Confidence Interval
+US (SEER+NPCR)(1),Breast (Situ),2018-2022,0,29.8,29.7,29.9,N/A , N/A , N/A,60125,stable,1.6,-0.3,3.5
+New York(7),Breast (Situ),2018-2022,36000,43.8,43.3,44.4,1,1,2,5358,rising,3,2,4.6
+Connecticut(7),Breast (Situ),2018-2022,9000,42.8,41.6,44.1,2,1,3,968,stable,-0.1,-0.5,0.3
+New Jersey(7),Breast (Situ),2018-2022,34000,41.5,40.7,42.2,3,2,4,2363,rising,2.3,0.7,4
+Rhode Island(2),Breast (Situ),2018-2022,44000,38.7,36.6,40.9,4,3,7,274,rising,0.9,0.1,1.7
+District of Columbia(2),Breast (Situ),2018-2022,11001,37.1,34.3,40.2,5,3,10,129,stable,-1.9,-5.7,0
+Massachusetts(2),Breast (Situ),2018-2022,25000,36.4,35.6,37.2,6,4,8,1586,stable,2.1,-1.9,5.2
+Hawaii(7),Breast (Situ),2018-2022,15000,35.3,33.5,37.2,7,4,12,321,stable,-0.1,-0.8,0.7
+Delaware(2),Breast (Situ),2018-2022,10000,35.3,33.2,37.5,8,4,13,237,rising,9.3,3.2,18.1
+Wisconsin(2),Breast (Situ),2018-2022,55000,33.6,32.7,34.5,9,7,13,1215,rising,0.7,0.3,1.2
+Illinois(7),Breast (Situ),2018-2022,17000,32.7,32.1,33.3,10,8,15,2503,rising,3.3,1.5,4.5
+New Hampshire(2),Breast (Situ),2018-2022,33000,32.6,30.9,34.5,11,7,20,298,falling,-1,-1.5,-0.5
+North Carolina(2),Breast (Situ),2018-2022,37000,32.6,32,33.3,12,9,15,2175,rising,1.2,0.6,1.9
+Virginia(2),Breast (Situ),2018-2022,51000,32.2,31.5,32.9,13,9,18,1689,rising,3.2,0.7,6.6
+Michigan(2),Breast (Situ),2018-2022,26000,31.7,31.1,32.4,14,11,19,2021,stable,-0.3,-0.8,0.2
+Maryland(2),Breast (Situ),2018-2022,24000,31.7,30.9,32.5,15,10,19,1233,rising,3.7,1.6,7.6
+Washington(1),Breast (Situ),2018-2022,53000,31.6,30.9,32.4,16,10,19,1444,stable,1.5,-0.1,3.3
+Pennsylvania(2),Breast (Situ),2018-2022,42000,31.6,31,32.1,17,11,19,2625,stable,-0.5,-2.8,0.1
+Minnesota(2),Breast (Situ),2018-2022,27000,30.7,29.8,31.5,18,14,21,1023,rising,2,0.1,4.2
+South Carolina(2),Breast (Situ),2018-2022,45000,30.3,29.5,31.2,19,15,22,1043,stable,-0.5,-1.8,1.5
+Iowa(7),Breast (Situ),2018-2022,19000,30,28.9,31.2,20,14,26,566,rising,0.7,0.3,1.1
+Nebraska(2),Breast (Situ),2018-2022,31000,28.9,27.4,30.4,21,17,35,321,stable,0.1,-0.6,0.9
+Georgia(7),Breast (Situ),2018-2022,13000,28.7,28.1,29.3,22,20,28,1846,stable,0.2,-0.3,0.7
+South Dakota(2),Breast (Situ),2018-2022,46000,28.7,26.5,31,23,12,38,149,falling,-1.6,-3.6,-0.4
+Florida(2),Breast (Situ),2018-2022,12000,28.3,27.9,28.7,24,21,29,4267,rising,0.4,0.1,0.7
+Colorado(2),Breast (Situ),2018-2022,8000,28.3,27.5,29.2,25,20,32,928,stable,2.5,-0.1,4.2
+Missouri(2),Breast (Situ),2018-2022,29000,27.9,27.2,28.7,26,21,34,1086,rising,0.7,0.2,1.2
+Maine(2),Breast (Situ),2018-2022,23000,27.9,26.3,29.6,27,19,38,274,stable,4.3,-1.8,8.8
+Kentucky(7),Breast (Situ),2018-2022,21000,27.5,26.6,28.4,28,21,37,785,rising,1,0.7,1.3
+Indiana(2),Breast (Situ),2018-2022,18000,27.3,26.6,28.1,29,23,37,1129,stable,0.1,-0.3,0.6
+Arkansas(2),Breast (Situ),2018-2022,5000,27.1,26,28.3,30,22,38,502,rising,1.1,0.6,1.6
+California(7),Breast (Situ),2018-2022,6000,27.1,26.8,27.4,31,27,36,6162,stable,-0.3,-1.5,0.1
+Ohio(2),Breast (Situ),2018-2022,39000,27,26.4,27.5,32,26,38,2018,stable,-0.1,-0.5,0.4
+Oregon(2),Breast (Situ),2018-2022,41000,26.9,25.9,27.8,33,24,38,711,stable,4.1,-0.4,9.4
+Idaho(7),Breast (Situ),2018-2022,16000,26.8,25.3,28.2,34,22,41,288,stable,0.6,-0.2,1.4
+Louisiana(7),Breast (Situ),2018-2022,22000,26.5,25.6,27.4,35,27,39,757,rising,1.2,0.7,1.7
+Alaska(2),Breast (Situ),2018-2022,2900,26.4,24.1,29,36,20,46,99,falling,-1.8,-3.2,-0.6
+Mississippi(2),Breast (Situ),2018-2022,28000,26.1,25,27.2,37,27,41,488,rising,1.6,0.7,2.5
+North Dakota(2),Breast (Situ),2018-2022,38000,25.7,23.4,28.1,38,21,47,105,stable,-1.5,-6.9,0.5
+Utah(7),Breast (Situ),2018-2022,49000,25.1,23.9,26.2,39,32,45,379,rising,6.3,1.4,8.8
+Kansas(2),Breast (Situ),2018-2022,20000,24.7,23.6,25.8,40,35,46,427,stable,-0.7,-3.9,0.5
+Arizona(2),Breast (Situ),2018-2022,4000,24.3,23.6,25,41,38,45,1082,falling,-1,-2.3,-0.2
+Alabama(2),Breast (Situ),2018-2022,1000,23.8,23.1,24.6,42,38,47,780,stable,-0.6,-1.3,0
+Montana(2),Breast (Situ),2018-2022,30000,23.8,22.1,25.6,43,35,48,169,falling,-1.3,-2.1,-0.6
+West Virginia(2),Breast (Situ),2018-2022,54000,23.8,22.5,25.1,44,37,48,287,rising,1.4,0.1,5
+Tennessee(2),Breast (Situ),2018-2022,47000,23.2,22.6,23.9,45,41,48,1019,falling,-1.5,-2.4,-0.9
+Texas(7),Breast (Situ),2018-2022,48000,23.2,22.9,23.6,46,42,47,3689,stable,0,-0.4,0.4
+Vermont(2),Breast (Situ),2018-2022,50000,21.8,19.8,24,47,39,50,98,falling,-5.3,-8.7,-3.9
+Oklahoma(2),Breast (Situ),2018-2022,40000,21.7,20.8,22.6,48,46,50,512,stable,-0.7,-1.4,0
+Wyoming(2),Breast (Situ),2018-2022,56000,20.8,18.6,23.2,49,42,51,72,rising,7.9,0.2,15.7
+Nevada(2),Breast (Situ),2018-2022,32000,20.5,19.6,21.5,50,47,50,387,stable,-0.4,-1.3,0.5
+Puerto Rico(2),Breast (Situ),2018-2022,72001,20.3,19.5,21.2,N/A , N/A , N/A,479,rising,2.3,1.5,3.2
+New Mexico(7),Breast (Situ),2018-2022,35000,17.6,16.6,18.7,51,50,51,239,stable,-0.1,-0.7,0.5
